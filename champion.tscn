@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dgsfqocx5v1ri"]
+
+[ext_resource type="Texture2D" uid="uid://deryeedrnu71p" path="res://assets/sprites/magic_man.png" id="1_sefuv"]
+[ext_resource type="Script" uid="uid://dvljh5qm3d7wu" path="res://champion.gd" id="1_yljst"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v2eto"]
+size = Vector2(7, 12)
+
+[node name="Champion" type="CharacterBody2D" unique_id=758226119]
+script = ExtResource("1_yljst")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=952657818]
+texture = ExtResource("1_sefuv")
+
+[node name="HealthBar" type="ProgressBar" parent="." unique_id=1207013764]
+offset_left = -10.0
+offset_top = -13.0
+offset_right = 9.0
+offset_bottom = -9.0
+step = 0.1
+show_percentage = false
+metadata/_edit_use_anchors_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=978164276]
+position = Vector2(-0.5, 2)
+shape = SubResource("RectangleShape2D_v2eto")

@@ -1,0 +1,30 @@
+[
+	{ "id": "gravemaw",     "name": "Gravemaw",     "archetype": "TANK",      "roles": ["TOP", "SUPPORT"],  "early": 4, "mid": 6, "late": 7, "laning": 5, "skirmish": 4, "teamfight": 9, "difficulty": 3 },
+	{ "id": "korrath",      "name": "Korrath",      "archetype": "FIGHTER",   "roles": ["TOP", "JUNGLE"],   "early": 7, "mid": 7, "late": 5, "laning": 7, "skirmish": 8, "teamfight": 5, "difficulty": 5 },
+	{ "id": "vellan",       "name": "Vellan",       "archetype": "FIGHTER",   "roles": ["TOP", "MID"],      "early": 5, "mid": 6, "late": 8, "laning": 5, "skirmish": 7, "teamfight": 6, "difficulty": 8 },
+	{ "id": "thessaly",     "name": "Thessaly",     "archetype": "TANK",      "roles": ["TOP"],             "early": 6, "mid": 6, "late": 6, "laning": 6, "skirmish": 5, "teamfight": 8, "difficulty": 4 },
+	{ "id": "brannoc",      "name": "Brannoc",      "archetype": "TANK",      "roles": ["JUNGLE", "TOP"],   "early": 5, "mid": 7, "late": 6, "laning": 4, "skirmish": 6, "teamfight": 8, "difficulty": 3 },
+
+	{ "id": "nyxa",         "name": "Nyxa",         "archetype": "ASSASSIN",  "roles": ["JUNGLE", "MID"],   "early": 7, "mid": 8, "late": 5, "laning": 5, "skirmish": 9, "teamfight": 4, "difficulty": 8 },
+	{ "id": "hollowfang",   "name": "Hollowfang",   "archetype": "FIGHTER",   "roles": ["JUNGLE"],          "early": 8, "mid": 6, "late": 4, "laning": 5, "skirmish": 8, "teamfight": 5, "difficulty": 4 },
+	{ "id": "quillon",      "name": "Quillon",      "archetype": "ASSASSIN",  "roles": ["JUNGLE"],          "early": 5, "mid": 7, "late": 8, "laning": 4, "skirmish": 8, "teamfight": 6, "difficulty": 7 },
+	{ "id": "mossbeard",    "name": "Mossbeard",    "archetype": "TANK",      "roles": ["JUNGLE", "SUPPORT"], "early": 6, "mid": 6, "late": 6, "laning": 4, "skirmish": 6, "teamfight": 8, "difficulty": 2 },
+
+	{ "id": "aurelith",     "name": "Aurelith",     "archetype": "MAGE",      "roles": ["MID"],             "early": 5, "mid": 7, "late": 8, "laning": 6, "skirmish": 5, "teamfight": 9, "difficulty": 5 },
+	{ "id": "zephyrine",    "name": "Zephyrine",    "archetype": "MAGE",      "roles": ["MID", "SUPPORT"],  "early": 6, "mid": 7, "late": 6, "laning": 7, "skirmish": 6, "teamfight": 7, "difficulty": 6 },
+	{ "id": "kestrel",      "name": "Kestrel",      "archetype": "ASSASSIN",  "roles": ["MID"],             "early": 7, "mid": 8, "late": 5, "laning": 7, "skirmish": 9, "teamfight": 4, "difficulty": 9 },
+	{ "id": "oromund",      "name": "Oromund",      "archetype": "MAGE",      "roles": ["MID"],             "early": 3, "mid": 6, "late": 10, "laning": 4, "skirmish": 4, "teamfight": 9, "difficulty": 6 },
+	{ "id": "tavi",         "name": "Tavi",         "archetype": "MAGE",      "roles": ["MID", "BOT"],      "early": 7, "mid": 6, "late": 6, "laning": 8, "skirmish": 6, "teamfight": 6, "difficulty": 4 },
+
+	{ "id": "sable",        "name": "Sable",        "archetype": "MARKSMAN",  "roles": ["BOT"],             "early": 6, "mid": 7, "late": 7, "laning": 7, "skirmish": 6, "teamfight": 7, "difficulty": 5 },
+	{ "id": "lirien",       "name": "Lirien",       "archetype": "MARKSMAN",  "roles": ["BOT"],             "early": 3, "mid": 6, "late": 10, "laning": 4, "skirmish": 5, "teamfight": 9, "difficulty": 7 },
+	{ "id": "rook",         "name": "Rook",         "archetype": "MARKSMAN",  "roles": ["BOT", "MID"],      "early": 8, "mid": 7, "late": 5, "laning": 8, "skirmish": 7, "teamfight": 6, "difficulty": 5 },
+	{ "id": "calder",       "name": "Calder",       "archetype": "MARKSMAN",  "roles": ["BOT", "TOP"],      "early": 6, "mid": 6, "late": 7, "laning": 7, "skirmish": 5, "teamfight": 7, "difficulty": 6 },
+	{ "id": "wren",         "name": "Wren",         "archetype": "MARKSMAN",  "roles": ["BOT"],             "early": 5, "mid": 7, "late": 8, "laning": 6, "skirmish": 6, "teamfight": 8, "difficulty": 8 },
+
+	{ "id": "elowen",       "name": "Elowen",       "archetype": "ENCHANTER", "roles": ["SUPPORT"],         "early": 5, "mid": 6, "late": 8, "laning": 6, "skirmish": 4, "teamfight": 8, "difficulty": 4 },
+	{ "id": "brightwarden", "name": "Brightwarden", "archetype": "TANK",      "roles": ["SUPPORT"],         "early": 6, "mid": 7, "late": 6, "laning": 5, "skirmish": 7, "teamfight": 8, "difficulty": 3 },
+	{ "id": "mirelle",      "name": "Mirelle",      "archetype": "ENCHANTER", "roles": ["SUPPORT", "MID"],  "early": 6, "mid": 6, "late": 7, "laning": 7, "skirmish": 5, "teamfight": 7, "difficulty": 6 },
+	{ "id": "hask",         "name": "Hask",         "archetype": "TANK",      "roles": ["SUPPORT", "JUNGLE"], "early": 7, "mid": 7, "late": 5, "laning": 6, "skirmish": 8, "teamfight": 6, "difficulty": 7 },
+	{ "id": "ondine",       "name": "Ondine",       "archetype": "ENCHANTER", "roles": ["SUPPORT"],         "early": 4, "mid": 6, "late": 9, "laning": 5, "skirmish": 4, "teamfight": 8, "difficulty": 5 }
+]
